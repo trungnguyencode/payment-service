@@ -1,0 +1,20 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: payment-service
+  title: payment-service
+  annotations:
+    circleci.com/project-slug: github/trungnguyencode/payment-service
+    github.com/project-slug: trungnguyencode/payment-service
+    sonarqube.org/project-key: trungnguyencode_payment-service
+  tags:
+    - spring-boot
+    - java
+    - maven
+    - circleci
+    - renovate
+    - sonarqube
+spec:
+  type: service
+  owner: piotr.minkowski@gmail.com
+  lifecycle: experimental
